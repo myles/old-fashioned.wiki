@@ -1,1 +1,3 @@
-Welcome to the old-fashioned wiki!
+# Welcome
+
+Thanks for visiting the **Old Fashioned** wiki!
