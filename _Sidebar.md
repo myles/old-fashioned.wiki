@@ -5,3 +5,6 @@
   * [[Reboot|Components/Reboot]]
   * [[Syntax Highlighting|Components/SyntaxHighlighting]]
   * [[Type|Components/Type]]
+* [[Functions]]
+* [[Mixins]]
+* [[Utilities]]
