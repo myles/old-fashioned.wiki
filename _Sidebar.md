@@ -1,3 +1,7 @@
+* [[Getting Started]]
+
+# Usage
+
 * [[Components]]
   * [[Layout|Components/Layout]]
   * [[Navigation|Components/Navigation]]
@@ -8,3 +12,7 @@
 * [[Functions]]
 * [[Mixins]]
 * [[Utilities]]
+
+# Development
+
+* [[Development]]
