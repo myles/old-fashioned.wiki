@@ -1,6 +1,6 @@
 * [[Getting Started]]
 
-# Usage
+## Usage
 
 * [[Components]]
   * [[Layout|Components/Layout]]
@@ -13,6 +13,6 @@
 * [[Mixins]]
 * [[Utilities]]
 
-# Development
+## Development
 
 * [[Development]]
