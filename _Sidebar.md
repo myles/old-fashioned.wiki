@@ -1,6 +1,6 @@
 * [[Getting Started]]
 
-## Usage
+## API
 
 * [[Components]]
   * [[Layout|Components/Layout]]
