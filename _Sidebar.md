@@ -9,6 +9,7 @@
   * [[Reboot|Components/Reboot]]
   * [[Syntax Highlighting|Components/SyntaxHighlighting]]
   * [[Type|Components/Type]]
+  * [[Pagination|Components/Pagination]]
 * [[Functions]]
 * [[Mixins]]
 * [[Utilities]]
