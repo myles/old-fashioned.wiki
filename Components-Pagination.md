@@ -6,6 +6,7 @@
 .pagination {
     @extend %pagination;
 }
+```
 
 ```html
 <div class="pagination">
