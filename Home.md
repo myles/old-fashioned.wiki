@@ -1,1 +1,1 @@
-Welcome to the old-fashioned wiki!
+Welcome to the Old Fashioned documentation.
